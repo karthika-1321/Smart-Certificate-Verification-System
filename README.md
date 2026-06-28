@@ -12,7 +12,7 @@ Features
 - Buzzer notification
 - ESP32 microcontroller-based design
 - Wokwi simulation
-- EasyEDA PCB design support
+
 
 Components Used
 
@@ -28,7 +28,6 @@ Software Tools
 
 - Wokwi Simulator
 - Arduino IDE
-- EasyEDA
 - GitHub
 
 Applications
